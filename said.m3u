@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AzTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Azerbaijan.svg/1280px-Flag_of_Azerbaijan.svg.png", AzTV
+http://str.yodacdn.net/aztv/index.m3u8
+#EXTINF:-1 tvg-id="TRT1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Flag_of_Turkey.svg/1280px-Flag_of_Turkey.svg.png", TRT 1
+http://trt1hd-lh.akamaihd.net/i/trt1hd_1@130377/master.m3u8
+#EXTINF:-1 tvg-id="RTRPlaneta" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Russia.svg/1280px-Flag_of_Russia.svg.png", RTR Planeta
+http://rtrplaneta-lh.akamaihd.net/i/rtrplaneta_1@130377/master.m3u8
